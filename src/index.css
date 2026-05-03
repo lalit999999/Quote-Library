@@ -1,0 +1,65 @@
+:root {
+  --text: #334155;
+  --text-soft: #5f6d83;
+  --text-h: #0f172a;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #d9e2ec;
+  --accent: #6f4cff;
+  --accent-strong: #4f46e5;
+  --focus-ring: rgba(111, 76, 255, 0.35);
+  --tag-border: #dbe4ff;
+  --tag-bg: #eef2ff;
+
+  font: 16px/1.45 Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  letter-spacing: 0.01em;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #cbd5e1;
+    --text-soft: #94a3b8;
+    --text-h: #f8fafc;
+    --bg: #0f172a;
+    --surface: #111c30;
+    --border: #25324a;
+    --accent: #8b7bff;
+    --accent-strong: #6366f1;
+    --focus-ring: rgba(139, 123, 255, 0.45);
+    --tag-border: #313f63;
+    --tag-bg: #1b2742;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  text-align: center;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+}
